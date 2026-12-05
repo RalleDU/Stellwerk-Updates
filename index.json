@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "erzeugt": "2026-12-04T22:23:29Z",
+ "commit": "b96b9672",
+ "anlagen": {
+  "dortmund-hbf": {
+   "name": "Dortmund Hbf",
+   "stand": "2026-12-04T22:23:29Z",
+   "commit": "b96b9672",
+   "programm_min": "0.10.29",
+   "datei": "dortmund-hbf_20261204T222329Z.stwpak",
+   "groesse": 8835969,
+   "sha256": "b8fb10af9b72f91a70098c102f94e951620b86c7412c1b636b9f3619caaac457",
+   "inhalt": "b751d6149aaf321ae1053454925b2a02dc720c9f6a0402be537857dbaf2f9b05",
+   "quelle": "172f3108d6e4c9ac28fe9b9155d51bbd5cad742cd43db99121406d1cdb26dac4"
+  },
+  "duesseldorf-hbf": {
+   "name": "Düsseldorf Hbf",
+   "stand": "2026-12-04T22:23:29Z",
+   "commit": "b96b9672",
+   "programm_min": "0.10.29",
+   "datei": "duesseldorf-hbf_20261204T222329Z.stwpak",
+   "groesse": 8749423,
+   "sha256": "74c0570545886a10de092c89e263cc7ab41509a10521a426392afd1dfc2ac567",
+   "inhalt": "edfb21b1ef82b22ebe7ede8943a8070d46cd721113509e979dd8e39a5e43e41e",
+   "quelle": "e1ff997664bbebc19593c5d73c7e6c85f0607001db36153a9fecc3052cc8d762"
+  },
+  "duesseldorf-unterrath": {
+   "name": "Düsseldorf-Unterrath",
+   "stand": "2026-12-04T22:23:29Z",
+   "commit": "b96b9672",
+   "programm_min": "0.10.29",
+   "datei": "duesseldorf-unterrath_20261204T222329Z.stwpak",
+   "groesse": 7353199,
+   "sha256": "74cefacbd24f33c3564bec1544a020ec250c551981ead33c33a06878a0b2bd54",
+   "inhalt": "951d95031f90b87ac798b5ac1619044c9b59aad7988ebe90c8ff74244fba7874",
+   "quelle": "89c601d8aa801ebbad635e7531a679135d0e64f1ef715d615da4281fbcaa6851"
+  },
+  "hamburg-hbf": {
+   "name": "Hamburg Hbf",
+   "stand": "2026-12-04T22:23:29Z",
+   "commit": "b96b9672",
+   "programm_min": "0.10.29",
+   "datei": "hamburg-hbf_20261204T222329Z.stwpak",
+   "groesse": 1534810,
+   "sha256": "2cfcc167bc9680146944a65b846132f11be9a8436257a2cbc858db980e9f33fd",
+   "inhalt": "12971b5120216d39d7e12e5fa684319564156e661f3273728d6abdd5b412e005",
+   "quelle": "a919388733592507c9562011680588f2e94145473639bf95d4d248d8a27fe777"
+  },
+  "wuerzburg-hbf": {
+   "name": "Würzburg Hbf",
+   "stand": "2026-12-04T22:23:29Z",
+   "commit": "b96b9672",
+   "programm_min": "0.10.29",
+   "datei": "wuerzburg-hbf_20261204T222329Z.stwpak",
+   "groesse": 1937986,
+   "sha256": "d135a30ad436540db47d967aac084cfddc1673ffb494a07259c1c89d93570c99",
+   "inhalt": "a286a6fec74226082c6458965026e53e2f2e339844e0678185fd2c16f7776c3b",
+   "quelle": "a78182fe06b52a45f7ab6b8040171da4692dee9c2a8f91fc51d197e67c329dc4"
+  }
+ },
+ "schluessel": "c28d2bb3d27955ee"
+}
