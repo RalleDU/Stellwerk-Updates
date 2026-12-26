@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "erzeugt": "2026-12-26T00:29:50Z",
+ "commit": "95bf77a0",
+ "anlagen": {
+  "dortmund-hbf": {
+   "name": "Dortmund Hbf",
+   "stand": "2026-12-26T00:29:50Z",
+   "commit": "95bf77a0",
+   "programm_min": "0.10.40",
+   "datei": "dortmund-hbf_20261226T002950Z.stwpak",
+   "groesse": 8866041,
+   "sha256": "8fe4d46a2d355b7cc39c140f2c7948d369f7be56705d8df41441560a6f2f4c41",
+   "inhalt": "e687a0bcb515b40a17155fdc0462d0be3bfa6ad7ee435e80678634ba1473ed1f",
+   "quelle": "f3fa5720a4c8227e1b472f171b4e22ba20751fa09c02ab089a41cd9170faedc0"
+  },
+  "oberhausen-hbf": {
+   "name": "Oberhausen Hbf",
+   "stand": "2026-12-26T00:29:50Z",
+   "commit": "95bf77a0",
+   "programm_min": "0.10.41",
+   "datei": "oberhausen-hbf_20261226T002950Z.stwpak",
+   "groesse": 547820,
+   "sha256": "81a22d10d91325cfb83a845aeaff0971f33e846dc3b0b495a0de670bd7f24f44",
+   "inhalt": "8ec9ebffd0166d197bcdf1f549ce1172a43cb8785584e4c39d46d29cf6622390",
+   "quelle": "9af864d13260f373dff5f9420dc23ef7506e15f2a169eaaf1b948ef2c846a81e"
+  },
+  "duisburg-hbf": {
+   "name": "Duisburg Hbf",
+   "stand": "2026-12-26T00:29:50Z",
+   "commit": "95bf77a0",
+   "programm_min": "0.10.41",
+   "datei": "duisburg-hbf_20261226T002950Z.stwpak",
+   "groesse": 378581,
+   "sha256": "45f8de002c1250a0673b2b4cd186d983c9d68e7b5ecfef5d43503c908e9ca7ef",
+   "inhalt": "63fc1d403f8bc6af91f3538b592fcf98402fc86d34e17a22cacf9a8582671a04",
+   "quelle": "be09470f4c180725657c0a2b01fa7ef1a4a0857e902191fb82d98bddc057d158"
+  },
+  "duesseldorf-hbf": {
+   "name": "Düsseldorf Hbf",
+   "stand": "2026-12-26T00:29:50Z",
+   "commit": "95bf77a0",
+   "programm_min": "0.10.40",
+   "datei": "duesseldorf-hbf_20261226T002950Z.stwpak",
+   "groesse": 8819229,
+   "sha256": "3f587c806f2d0947284b8617e4295b05f645c240560244c597fbd6b37376a222",
+   "inhalt": "c85c87cd1e806b63ceea667a6ee35249fa0f4d74029f872b802f9b94765217b1",
+   "quelle": "741c6c5e12cf8c8693d1c6969eb8059750989a60a5c3e44f8bfba4d531c2d254"
+  },
+  "duesseldorf-unterrath": {
+   "name": "Düsseldorf-Unterrath",
+   "stand": "2026-12-26T00:29:50Z",
+   "commit": "95bf77a0",
+   "programm_min": "0.10.40",
+   "datei": "duesseldorf-unterrath_20261226T002950Z.stwpak",
+   "groesse": 7393884,
+   "sha256": "03bdb64b8bfe9bf617c4d274fc65ed331d2fb7327719a4bfd4a5a5d88c14ee8f",
+   "inhalt": "f6361ce35841750d06b97ecf39e034a88257fe8b8b2d150a9cd55eedd2bd7d4b",
+   "quelle": "6639335002351ec5d582da245a4eedeabb6ba8c1c771cc32dda3ce4af54ae140"
+  },
+  "hamburg-hbf": {
+   "name": "Hamburg Hbf",
+   "stand": "2026-12-26T00:29:50Z",
+   "commit": "95bf77a0",
+   "programm_min": "0.10.40",
+   "datei": "hamburg-hbf_20261226T002950Z.stwpak",
+   "groesse": 1579043,
+   "sha256": "870add15b1e092bf07e575b78e3224cde8c47d8f41d28aed56779568b2d436a3",
+   "inhalt": "675577c24b3ce2e74b1efa8b9f06df38426748e5f09cd9026d96a52259af30ab",
+   "quelle": "f848302789e525038041459d0210aacf96ca2d2b87f05b52ae14008b58f671ce"
+  },
+  "wuerzburg-hbf": {
+   "name": "Würzburg Hbf",
+   "stand": "2026-12-26T00:29:50Z",
+   "commit": "95bf77a0",
+   "programm_min": "0.10.40",
+   "datei": "wuerzburg-hbf_20261226T002950Z.stwpak",
+   "groesse": 2059775,
+   "sha256": "078e43c8458b0ae727c2104d295edad7ebac9789418e0d5ba8cc5cc66d03897c",
+   "inhalt": "0fbfd24f01525c8d401d783c433525211c6776fc361805f4778f92ea8505126b",
+   "quelle": "c9abe6b25fdc38103684e75dabbecf35ca1b26a371e327ceccb8f92060bd87e7"
+  }
+ },
+ "schluessel": "c28d2bb3d27955ee"
+}
